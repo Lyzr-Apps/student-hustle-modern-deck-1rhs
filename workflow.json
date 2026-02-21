@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "financial_insights_agent",
+      "type": "Agent",
+      "label": "Financial Insights Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996424730bbd74d53e8b38",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1
+    },
+    {
+      "id": "freelance_gig_finder_agent",
+      "type": "Agent",
+      "label": "Freelance Gig Finder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996425a63b170a3b817174",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "financial_insights_agent"
+    },
+    {
+      "source": "financial_insights_agent",
+      "target": "freelance_gig_finder_agent"
+    }
+  ]
+}

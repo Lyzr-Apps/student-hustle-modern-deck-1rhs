@@ -1,0 +1,68 @@
+{
+  "agent_name": "Financial Insights Agent",
+  "agent_id": "69996424730bbd74d53e8b38",
+  "description": "Analyzes the student's expense data, spending patterns, and budget utilization to generate actionable insights, budget alerts, savings tips, and spending category breakdowns. Processes income vs. expense ratios and flags overspending.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "totalSpent": "number",
+    "totalIncome": "number",
+    "netSavings": "number",
+    "budgetAlerts": [
+      {
+        "category": "string",
+        "spent": "number",
+        "budget": "number",
+        "percentage": "number",
+        "status": "string"
+      }
+    ],
+    "spendingBreakdown": [
+      {
+        "category": "string",
+        "amount": "number",
+        "percentage": "number"
+      }
+    ],
+    "savingsTips": [
+      {
+        "tip": "string",
+        "potentialSaving": "string"
+      }
+    ],
+    "trendAnalysis": "string",
+    "overallHealthScore": "number",
+    "healthLabel": "string"
+  },
+  "example_response": {
+    "totalSpent": 0,
+    "totalIncome": 0,
+    "netSavings": 0,
+    "budgetAlerts": [
+      {
+        "category": "sample string",
+        "spent": 0,
+        "budget": 0,
+        "percentage": 0,
+        "status": "sample string"
+      }
+    ],
+    "spendingBreakdown": [
+      {
+        "category": "sample string",
+        "amount": 0,
+        "percentage": 0
+      }
+    ],
+    "savingsTips": [
+      {
+        "tip": "sample string",
+        "potentialSaving": "sample string"
+      }
+    ],
+    "trendAnalysis": "sample string",
+    "overallHealthScore": 0,
+    "healthLabel": "sample string"
+  }
+}

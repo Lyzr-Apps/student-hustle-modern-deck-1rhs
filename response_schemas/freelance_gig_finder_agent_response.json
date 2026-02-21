@@ -1,0 +1,44 @@
+{
+  "agent_name": "Freelance Gig Finder Agent",
+  "agent_id": "69996425a63b170a3b817174",
+  "description": "Searches the web for current freelance opportunities, part-time gigs, and remote work suitable for students. Filters results by the student's skills, preferred categories, location (remote/local), and pay range. Returns curated, actionable opportunity listings.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "opportunities": [
+      {
+        "title": "string",
+        "platform": "string",
+        "estimatedPay": "string",
+        "category": "string",
+        "description": "string",
+        "applyUrl": "string",
+        "locationType": "string"
+      }
+    ],
+    "searchSummary": "string",
+    "totalFound": "number",
+    "skillsMatched": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "opportunities": [
+      {
+        "title": "sample string",
+        "platform": "sample string",
+        "estimatedPay": "sample string",
+        "category": "sample string",
+        "description": "sample string",
+        "applyUrl": "sample string",
+        "locationType": "sample string"
+      }
+    ],
+    "searchSummary": "sample string",
+    "totalFound": 0,
+    "skillsMatched": [
+      "sample string"
+    ]
+  }
+}
